@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`defense-stack/nist-csf-assessment`](https://github.com/Unskilled0ne/defense-stack/tree/main/nist-csf-assessment) with its full history. This repository is archived.
+
 # nist-csf-assessment
 
 Scores an organisation against NIST CSF 2.0 from a JSON file of assessed
